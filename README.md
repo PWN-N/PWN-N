@@ -2,13 +2,13 @@
 
 \<!--                    INTRODUCTION                       -->
 
-\<!-- ====================================================== -->
+<!-- ====================================================== -->
 
-\<h1 align="center">Hey there, I'm Pawan 👋\</h1>
+<h1 align="center">Hey there, I'm Pawan 👋</h1>
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;AI%2FML+Enthusiast;DevOps+Learner;IoT+%26+Automation+Explorer;Building+Real+World+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=23\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Developer;AI%2FML+Enthusiast;DevOps+Learner;IoT+%26+Automation+Explorer;Building+Real+World+Applications)" alt="Typing SVG"/>
-\</p>
+</p>
 
 \<p align="center">
 &#x20; \<img src="[https://komarev.com/ghpvc/?username=PWN-N&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=PWN-N\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile Views"/>
@@ -41,7 +41,7 @@ I'm a developer passionate about building practical software solutions and explo
 
 ### 🌐 Frontend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,vite](https://skillicons.dev/icons?i=react,nextjs,tailwind,vite)" /> \</p>
+\<p>   <img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,vite](https://skillicons.dev/icons?i=react,nextjs,tailwind,vite)" /> </p>
 
 ### ⚙️ Backend Development
 
@@ -127,9 +127,7 @@ Exploring machine learning concepts and developing Python-based experiments and 
 
 ## 🔥 GitHub Contribution Streak
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=PWN-N&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=PWN-N\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
-\</p>
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=PWN-N&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=PWN-N\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/> \</p>
 
 ---
 
@@ -157,17 +155,11 @@ Exploring machine learning concepts and developing Python-based experiments and 
 &#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
 &#x20; \</a>
 
-&#x20; \<a href="[https://www.linkedin.com/in/pawan-nanaware-82a672313/](https://www.linkedin.com/in/pawan-nanaware-82a672313/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/pawan-nanaware-82a672313/](https://www.linkedin.com/in/pawan-nanaware-82a672313/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>
 
-&#x20; \<a href="[https://x.com/iamPwn23](https://x.com/iamPwn23)">
-&#x20;   \<img src="[https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=for-the-badge\&logo=x\&logoColor=white)" alt="X"/>
-&#x20; \</a>
+&#x20; \<a href="[https://x.com/iamPwn23](https://x.com/iamPwn23)">     \<img src="[https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=for-the-badge\&logo=x\&logoColor=white)" alt="X"/>   \</a>
 
-&#x20; \<a href="mailto\:pwnnanaware\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
-&#x20; \</a>
+&#x20; \<a href="mailto\:pwnnanaware\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a>
 
 \</p>
 
