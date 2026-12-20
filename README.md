@@ -131,6 +131,18 @@ Exploring machine learning concepts and building Python-based experiments and ap
 
 <hr/>
 
+
+<h2 align="center">🐍 My GitHub Contribution Snake</h2>
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/PWN-N/PWN-N/output/github-contribution-grid-snake-dark.svg"
+    alt="GitHub Contribution Snake Animation"
+    width="100%"
+  />
+</p>
+
+
 <h2>🔥 GitHub Contribution Streak</h2>
 
 <p align="center">
