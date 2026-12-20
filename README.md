@@ -38,7 +38,7 @@ I'm a developer passionate about building practical software solutions and explo
 
 <h3>💻 Programming Languages</h3>
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,c,cpp,html,css" alt="Programming Languages"/>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,cpp,html,css" alt="Programming Languages"/>
 </p>
 
 <h3>🌐 Frontend Development</h3>
@@ -68,7 +68,7 @@ I'm a developer passionate about building practical software solutions and explo
 
 <h3>🔌 IoT & Embedded Systems</h3>
 <p>
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" alt="IoT and Embedded Systems"/>
+  <img src="https://skillicons.dev/icons?i=arduino,esp-idf" alt="IoT and Embedded Systems"/>
 </p>
 
 <hr/>
