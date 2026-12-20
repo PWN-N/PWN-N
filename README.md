@@ -137,24 +137,6 @@ Exploring machine learning concepts and building Python-based experiments and ap
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=PWN-N&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 </p>
 
-<hr/>
-
-<h2>🏆 GitHub Trophies</h2>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=PWN-N&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies"/>
-</p>
-
-<hr/>
-
-<h2>🐍 Contribution Activity</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/PWN-N/PWN-N/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
-</p>
-
-<hr/>
-
 <h2>🤝 Connect With Me</h2>
 
 <p align="center">
