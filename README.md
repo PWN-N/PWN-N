@@ -75,9 +75,11 @@ I'm a developer passionate about building practical software solutions and explo
   &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/pandas/150458" width="50" height="50" alt="Pandas"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/matplotlib/11557C" width="50" height="50" alt="Matplotlib"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/seaborn/4C72B0" width="50" height="50" alt="Seaborn"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg"
+     width="50" height="50" alt="Matplotlib"/>
+<img src="https://raw.githubusercontent.com/mwaskom/seaborn/master/doc/_static/logo-wide-lightbg.svg"
+     width="65" height="50" alt="Seaborn"/>
+
 </p>
 <hr/>
 
