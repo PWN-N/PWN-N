@@ -58,7 +58,7 @@ I'm a developer passionate about building practical software solutions and explo
 
 <h3>🤖 AI / Machine Learning</h3>
 <p>
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" alt="AI and Machine Learning"/>
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,scikitlearn" alt="AI and Machine Learning"/>
 </p>
 
 <h3>☁️ DevOps & Cloud</h3>
