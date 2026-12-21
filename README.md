@@ -1,10 +1,10 @@
 
 <h1 align="center">Hey there, I'm Pawan 👋</h1>
 
-<h3 align="center">Full Stack Developer | AI/ML Enthusiast | DevOps Learner | IoT Explorer</h3>
+<h3 align="center">Full Stack Developer | AI/ML Enthusiast | DevOps and Cloud Architect | IoT Explorer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Real+World+Applications;Exploring+AI+and+Machine+Learning;Developing+Scalable+Web+Applications;Learning+Cloud+and+DevOps;Turning+Ideas+Into+Technology" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Real+World+Applications;Exploring+AI+and+Machine+Learning;Developing+Scalable+Web+Applications;Building+Cloud+%26+DevOps+Solutions;Turning+Ideas+Into+Technology" alt="Typing SVG"/>
 </p>
 
 <p align="center">
