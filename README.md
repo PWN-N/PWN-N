@@ -68,19 +68,18 @@ I'm a developer passionate about building practical software solutions and explo
 
 <hr/>
 
-
 <h3>📊 Data Science & Data Analysis</h3>
 
 <p align="left">
-  <img src="https://api.iconify.design/logos:numpy.svg" width="55" height="55" alt="NumPy"/>
+  <img src="https://cdn.simpleicons.org/numpy/013243" width="50" height="50" alt="NumPy"/>
   &nbsp;&nbsp;
-  <img src="https://api.iconify.design/logos:pandas-icon.svg" width="55" height="55" alt="Pandas"/>
+  <img src="https://cdn.simpleicons.org/pandas/150458" width="50" height="50" alt="Pandas"/>
   &nbsp;&nbsp;
-  <img src="https://api.iconify.design/logos:matplotlib-icon.svg" width="55" height="55" alt="Matplotlib"/>
+  <img src="https://cdn.simpleicons.org/matplotlib/11557C" width="50" height="50" alt="Matplotlib"/>
   &nbsp;&nbsp;
-  <img src="https://api.iconify.design/logos:seaborn-icon.svg" width="55" height="55" alt="Seaborn"/>
+  <img src="https://cdn.simpleicons.org/seaborn/4C72B0" width="50" height="50" alt="Seaborn"/>
 </p>
-
+<hr/>
 
 <h3>🔌 IoT & Embedded Systems</h3>
 <p>
