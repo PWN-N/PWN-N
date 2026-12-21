@@ -68,11 +68,16 @@ I'm a developer passionate about building practical software solutions and explo
 
 <hr/>
 
+
 <h3>📊 Data Science & Data Analysis</h3>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=numpy,pandas,matplotlib,seaborn" alt="NumPy, Pandas, Matplotlib and Seaborn"/>
+<p align="left">
+  <img src="https://devicons.io/devicons/icons/numpy.svg" width="50" height="50" alt="NumPy"/>
+  <img src="https://devicons.io/devicons/icons/pandas.svg" width="50" height="50" alt="Pandas"/>
+  <img src="https://devicons.io/devicons/icons/matplotlib.svg" width="50" height="50" alt="Matplotlib"/>
+  <img src="https://devicons.io/devicons/icons/seaborn.svg" width="50" height="50" alt="Seaborn"/>
 </p>
+
 
 <h3>🔌 IoT & Embedded Systems</h3>
 <p>
