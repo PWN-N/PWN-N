@@ -71,7 +71,7 @@ I'm a developer passionate about building practical software solutions and explo
 <h3>📊 Data Science & Data Analysis</h3>
 
 <p align="left">
-  <img src="https://cdn.simpleicons.org/numpy/013243" width="50" height="50" alt="NumPy"/>
+  <img src="https://devicons.io/devicons/icons/numpy.svg" width="50" height="50" alt="NumPy"/>
   &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/pandas/150458" width="50" height="50" alt="Pandas"/>
   &nbsp;&nbsp;
