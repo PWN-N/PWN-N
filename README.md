@@ -72,10 +72,13 @@ I'm a developer passionate about building practical software solutions and explo
 <h3>📊 Data Science & Data Analysis</h3>
 
 <p align="left">
-  <img src="https://devicons.io/devicons/icons/numpy.svg" width="50" height="50" alt="NumPy"/>
-  <img src="https://devicons.io/devicons/icons/pandas.svg" width="50" height="50" alt="Pandas"/>
-  <img src="https://devicons.io/devicons/icons/matplotlib.svg" width="50" height="50" alt="Matplotlib"/>
-  <img src="https://devicons.io/devicons/icons/seaborn.svg" width="50" height="50" alt="Seaborn"/>
+  <img src="https://api.iconify.design/logos:numpy.svg" width="55" height="55" alt="NumPy"/>
+  &nbsp;&nbsp;
+  <img src="https://api.iconify.design/logos:pandas-icon.svg" width="55" height="55" alt="Pandas"/>
+  &nbsp;&nbsp;
+  <img src="https://api.iconify.design/logos:matplotlib-icon.svg" width="55" height="55" alt="Matplotlib"/>
+  &nbsp;&nbsp;
+  <img src="https://api.iconify.design/logos:seaborn-icon.svg" width="55" height="55" alt="Seaborn"/>
 </p>
 
 
