@@ -86,6 +86,13 @@ I'm a developer passionate about building practical software solutions and explo
 <h3>🔌 IoT & Embedded Systems</h3>
 <p>
   <img src="https://skillicons.dev/icons?i=arduino,esp-idf" alt="IoT and Embedded Systems"/>
+  <img src="https://cdn.simpleicons.org/espressif/E7352C" width="50" height="50" alt="ESP32"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/espressif/E7352C" width="50" height="50" alt="ESP-IDF"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mqtt/660066" width="50" height="50" alt="MQTT"/>
+  &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" alt="Arduino and Raspberry Pi"/>
 </p>
 
 <hr/>
