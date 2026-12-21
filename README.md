@@ -88,10 +88,6 @@ I'm a developer passionate about building practical software solutions and explo
   <img src="https://skillicons.dev/icons?i=arduino" alt="IoT and Embedded Systems"/>
   <img src="https://cdn.simpleicons.org/espressif/E7352C" width="50" height="50" alt="ESP32"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/espressif/E7352C" width="50" height="50" alt="ESP-IDF"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/mqtt/660066" width="50" height="50" alt="MQTT"/>
-  &nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=raspberrypi" alt="Raspberry Pi"/>
 </p>
 
